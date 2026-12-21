@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "Pure Lean 4 Formal Resolution of HLTH-20766: Game-Theoretic Free-Riding, Targeted Institutional Spillovers, and Optimal Policy Mix for Vaccine Mandates"
+message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
+type: software
+authors:
+  - alias: sntntHb
+    name: sntntHb
+repository-code: "https://github.com/sntntHb/hlth-20766-vaccine-mandates-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - lean4
+  - formal-verification
+  - vaccine-mandates
+  - public-health-ethics
+  - behavioral-epidemiology
+  - game-theory
+  - hlth-20766
