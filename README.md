@@ -1,6 +1,7 @@
 # HLTH-20766: Formal Game-Theoretic & Behavioral Epidemiology Theory of Vaccine Mandates (Lean 4)
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20766-vaccine-mandates-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20766-vaccine-mandates-lean4/actions/workflows/verify-lean4.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467703.svg)](https://doi.org/10.5281/zenodo.25467703)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) resolution of the core mathematical, game-theoretic, and public-health ethics questions in **HLTH-20766** (Joan Stephenson, *"As Employers and Colleges Introduce COVID-19 Vaccine Mandates, Wider Use 'Remains an Open Question'"*, *JAMA Health Forum* **2**(4), e210874, 2021, `doi:10.1001/jamahealthforum.2021.0874`).
 
@@ -26,3 +27,9 @@ python3 verify_all.py
 ## Files
 - `VaccineMandatesResolution.lean`: Standalone zero-import Lean 4.36.0 formalization (`HLTH20766` namespace).
 - `verify_all.py`: Independent randomized and exact-rational verification suite.
+
+## Citation
+
+- **Version DOI (v1.0.1):** [10.5281/zenodo.25467703](https://doi.org/10.5281/zenodo.25467703)
+- **Concept DOI (all versions):** [10.5281/zenodo.25467702](https://doi.org/10.5281/zenodo.25467702)
+- **Zenodo Record:** https://zenodo.org/records/25467703
