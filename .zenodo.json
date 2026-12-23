@@ -1,0 +1,26 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20766: hlth-20766-vaccine-mandates-lean4",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20766</strong> (Joan Stephenson, <em>As Employers and Colleges Introduce COVID-19 Vaccine Mandates, Wider Use 'Remains an Open Question'</em>, <em>JAMA Health Forum</em> *<em>2</em>*(4). It formalizes idealized mathematical structures related to <strong>hlth-20766-vaccine-mandates-lean4</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 1 main theorem is proved: (1) <code>voluntary_nash_below_herd_immunity</code> (voluntary nash below herd immunity) establishes <code>herdThreshold R0 e − voluntaryNashCoverage R0 e r = r / (e · R0 · (e − r)) ∧ voluntaryNashCoverage R0 e r &lt; herdThreshold R0 e</code>. A concrete exact-rational witness <code>mandate_context_witness</code> over <code>RatQ</code> verifies <code>mkQ 1 2 &lt; mkQ 10 1·mandateNetCoverage (mkQ 1 2) (mkQ 1 5) (mkQ 1 10) (mkQ 1 5) ∧ mandateNetCoverage (mkQ 1 5) (mkQ 1 5) (mkQ 1 2) (mkQ 1 5) &lt; mkQ 0 1</code>.</p><p>All proofs are machine-checked in <code>VaccineMandatesResolution.lean</code> (1,396 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20766-vaccine-mandates-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "vaccine",
+    "mandates"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1001/jamahealthforum.2021.0874",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}

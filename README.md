@@ -1,4 +1,4 @@
-# HLTH-20766: Formal Game-Theoretic & Behavioral Epidemiology Theory of Vaccine Mandates (Lean 4)
+# HLTH-20766: Lean 4 Mathematical Model Formalization for HLTH-20766: hlth-20766-vaccine-mandates-lean4
 
 [![Verify Lean 4](https://github.com/sntntHb/hlth-20766-vaccine-mandates-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20766-vaccine-mandates-lean4/actions/workflows/verify-lean4.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467703.svg)](https://doi.org/10.5281/zenodo.25467703)
@@ -33,3 +33,7 @@ python3 verify_all.py
 - **Version DOI (v1.0.1):** [10.5281/zenodo.25467703](https://doi.org/10.5281/zenodo.25467703)
 - **Concept DOI (all versions):** [10.5281/zenodo.25467702](https://doi.org/10.5281/zenodo.25467702)
 - **Zenodo Record:** https://zenodo.org/records/25467703
+
+## Scope & Limitations
+
+This repository provides a standalone Lean 4 (`v4.36.0`, `Init`-only) formalization of a theoretical mathematical model inspired by the cited literature. The machine-checked proofs establish properties of the formal mathematical model itself and **do not claim to resolve the underlying empirical, clinical, epidemiological, or public-health policy open problems** discussed in the referenced work.
